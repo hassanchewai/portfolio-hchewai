@@ -48,8 +48,11 @@ if (!markdown) {
 const markdownModule = markdown;
 
 // Extract Markdown content and frontmatter
-const { Content } = markdownModule;
-const { featuredImage } = markdownModule.frontmatter;
+// @ts-ignore
+const Content = markdown.Content;
+
+// @ts-ignore
+const featuredImage = markdown.frontmatter.featuredImage;
 ---
 
 <html>
