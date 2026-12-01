@@ -1,16 +1,197 @@
----
 
+---
+import "../css/global.css";
 
 import Navigation from "../components/Navigation.astro";
-import "../css/global.css";
-import { Footer } from "../components/Footer.astro";
+import Footer from "../components/Footer.astro";
 ---
 
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<html>
-  <head> </head>
+    <title>Contact | Hassan Chewai</title>
+
+    <meta
+      name="description"
+      content="Get in touch with Hassan Chewai."
+    />
+  </head>
+
   <body>
     <Navigation />
-    <h1>Hello, World!</h1>
+
+    <main class="contact-content">
+
+      <!-- Contact Introduction -->
+      <header class="contact-header">
+        <h1>Have a Chat</h1>
+
+        <p>
+          Have any questions or just want to chat? This is the quickest
+          way to reach me.
+        </p>
+      </header>
+
+      <!-- Contact Section -->
+      <section class="contact-layout">
+
+        <!-- Contact Form -->
+        <form
+          action="https://api.web3forms.com/submit"
+          method="POST"
+          id="contact-form"
+          novalidate
+        >
+          <input
+            type="hidden"
+            name="access_key"
+            value={import.meta.env.PUBLIC_WEB3FORMS_ACCESS_KEY}
+          />
+
+          <input
+            type="hidden"
+            name="subject"
+            value="New Portfolio Enquiry"
+          />
+
+          <!-- Honeypot -->
+          <input
+            type="checkbox"
+            name="botcheck"
+            class="hidden"
+            tabindex="-1"
+            autocomplete="off"
+          />
+
+          <div class="form-fields">
+
+            <!-- Name -->
+            <div class="form-group">
+              <label for="name">Name</label>
+
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                minlength="2"
+                maxlength="60"
+                aria-describedby="name-error"
+                required
+              />
+
+              <span
+                class="field-error"
+                id="name-error"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+              <label for="email">Email</label>
+
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                aria-describedby="email-error"
+                required
+              />
+
+              <span
+                class="field-error"
+                id="email-error"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group message-group">
+              <label for="message">Message</label>
+
+              <textarea
+                id="message"
+                name="message"
+                rows="7"
+                minlength="10"
+                maxlength="2000"
+                aria-describedby="message-error"
+                required
+              ></textarea>
+
+              <span
+                class="field-error"
+                id="message-error"
+                aria-live="polite"
+              ></span>
+            </div>
+
+          </div>
+
+          <!-- Submission Feedback -->
+          <p
+            id="form-result"
+            class="form-result"
+            role="status"
+            aria-live="polite"
+          ></p>
+
+          <!-- Submit Button -->
+          <button type="submit" class="contact-submit">
+            Send
+          </button>
+
+        </form>
+
+        <!-- Direct Contact Details -->
+        <aside class="contact-details">
+
+          <!-- Email -->
+          <div class="contact-detail">
+            <p class="contact-email" id="contact-email">
+              hassan.chewai05@gmail.com
+            </p>
+
+            <button
+              type="button"
+              class="copy-email"
+              data-copy-email
+            >
+              Copy Email
+            </button>
+          </div>
+
+          <!-- Social Links -->
+          <div class="contact-socials">
+
+            <a
+              href="https://github.com/Hchewai"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <span>Hchewai</span>
+            </a>
+
+          </div>
+
+        </aside>
+
+      </section>
+
+    </main>
+
+    <Footer />
+
+    <!-- Contact JavaScript -->
+    <script>
+      import "../assets/js/contact.js";
+    </script>
+
   </body>
 </html>

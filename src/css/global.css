@@ -360,6 +360,303 @@ h6 {
   color: var(--informationtext);
 }
 
+/* =================================
+   CONTACT PAGE
+================================= */
+
+.contact-content {
+  width: 80%;
+  max-width: 1100px;
+  margin: 2rem auto 5rem;
+}
+
+/* Contact Introduction */
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 4.5rem;
+}
+
+.contact-header h1 {
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.contact-header p {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+/* Main Contact Layout */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.9fr;
+  gap: 5rem;
+  align-items: start;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* Form Layout */
+
+#contact-form {
+  width: 100%;
+}
+
+.form-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  color: var(--informationtext);
+  font-size: 0.9rem;
+  padding-left: 0.4rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  background: transparent;
+  color: var(--darkfont);
+  border: 1px solid #29292f;
+  border-radius: var(--borderradius);
+  padding: 0.8rem;
+  font: inherit;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input {
+  height: 50px;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 215px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--mainbutton);
+}
+
+/* Message Field */
+
+.message-group {
+  grid-column: 1 / -1;
+  margin-top: 0.5rem;
+}
+
+.message-group label {
+  text-align: center;
+  padding: 0;
+}
+
+/* Submit Button */
+
+.contact-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 128px;
+  height: 46px;
+  margin-top: 2rem;
+
+  background: var(--mainbutton);
+  color: white;
+  border: none;
+  border-radius: var(--borderradius);
+
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.contact-submit:hover {
+  background: #7969e5;
+}
+
+.contact-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Form Feedback */
+
+.form-result {
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+.form-result:empty {
+  display: none;
+}
+
+.form-result.success {
+  color: #75c995;
+}
+
+.form-result.error {
+  color: #ef7777;
+}
+
+/* Direct Contact Details */
+
+.contact-details {
+  padding-top: 0.8rem;
+  text-align: center;
+}
+
+.contact-email {
+  font-size: 1.1rem;
+  margin-bottom: 0.7rem;
+  overflow-wrap: anywhere;
+}
+
+.copy-email {
+  background: none;
+  border: none;
+  color: var(--informationtext);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.copy-email:hover {
+  color: var(--mainbutton);
+}
+
+/* Social Links */
+
+.contact-socials {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  color: var(--darkfont);
+  text-decoration: none;
+}
+
+.social-link:hover {
+  color: var(--mainbutton);
+}
+
+/* Honeypot */
+
+.hidden {
+  display: none !important;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+  .contact-content {
+    width: 90%;
+  }
+
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .contact-details {
+    padding-top: 0;
+  }
+
+  .contact-header {
+    margin-bottom: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .message-group {
+    grid-column: auto;
+  }
+
+  .contact-header h1 {
+    font-size: 2.8rem;
+  }
+
+  .contact-header p {
+    font-size: 1rem;
+  }
+
+  .contact-content {
+    margin-top: 3rem;
+  }
+}
+
+/* =================================
+   INLINE FIELD VALIDATION
+================================= */
+
+/* Invalid input styling */
+.form-group input.invalid,
+.form-group textarea.invalid {
+  border-color: #e16b6b;
+}
+
+/* Invalid input focus */
+.form-group input.invalid:focus,
+.form-group textarea.invalid:focus {
+  border-color: #e16b6b;
+  box-shadow: 0 0 0 2px rgb(225 107 107 / 12%);
+}
+
+/* Error messages */
+.field-error {
+  display: block;
+  min-height: 0;
+  color: #e16b6b;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+/* Don't reserve space when there is no error */
+.field-error:empty {
+  display: none;
+}
+
+/* Submission feedback */
+.form-result {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin-top: 1rem;
+}
+
+.form-result.success {
+  color: #75c995;
+}
+
+.form-result.error {
+  color: #e16b6b;
+}
+
 /*------------- Footer --------------------*/
 .site-footer {
   background-color: #333;
