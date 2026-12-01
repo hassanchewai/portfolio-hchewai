@@ -1,234 +1,315 @@
 /* Imports */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Jura:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Jura:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 
 /* Root and document css */
-*{
-    box-sizing: border-box;
+* {
+  box-sizing: border-box;
 }
 
-body{
-    margin: 0;
+body {
+  margin: 0;
 }
 :root {
-    --darkbody: #0D0D0F;
-    --darkfont: #F2F2F2;
-    --mainbutton: #8B7CF6;
-    --mainfont: "Inter";
-    --headingweight: 700;
-    --informationtext: #9A9AA3;
-    --fontlightweight: 250;
-    --bordercolor: #16161A;
-    --borderradius: 6px;
-    --mainheading: clamp(3.5rem, 5vw, 6rem);
---subheading: clamp(2.5rem, 3.5vw, 4rem);
-    --logo-font: "Jura";
-    --logo-size: 64px;
+  --darkbody: #0d0d0f;
+  --darkfont: #f2f2f2;
+  --mainbutton: #8b7cf6;
+  --mainfont: "Inter";
+  --headingweight: 700;
+  --informationtext: #9a9aa3;
+  --fontlightweight: 250;
+  --bordercolor: #16161a;
+  --borderradius: 6px;
+  --mainheading: clamp(3.5rem, 5vw, 6rem);
+  --subheading: clamp(2.5rem, 3.5vw, 4rem);
+  --logo-font: "Jura";
+  --logo-size: 64px;
 }
 
-.text-center{
-    text-align: center;
+.text-center {
+  text-align: center;
 }
-body{
-    background-color: var(--darkbody);
-    color: var(--darkfont);
-    font-family: var(--mainfont);
+body {
+  background-color: var(--darkbody);
+  color: var(--darkfont);
+  font-family: var(--mainfont);
 }
 
 /* Nav Section */
-nav{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    width: 90%;
-    margin: 0 auto;
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  margin: 0 auto;
 }
 
-nav ul{
-    display: flex;
-    align-items: center;
-    gap: 1em;
-    margin: 0;
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin: 0;
 }
 
-nav li{
-    text-decoration: none;
-    list-style: none;
+nav li {
+  text-decoration: none;
+  list-style: none;
 }
 
-nav a{
-    text-decoration: none;
-    color: #F2F2F2;
+nav a {
+  text-decoration: none;
+  color: #f2f2f2;
 }
 
-nav a:hover{
-    color: #9A9AA3;
+nav a:hover {
+  color: #9a9aa3;
 }
 
-
-.logo-styling{
-    font-family: var(--logo-font);
-    font-size: var(--logo-size);
+.logo-styling {
+  font-family: var(--logo-font);
+  font-size: var(--logo-size);
 }
-
 
 /* CTA Button */
-.cta-btn{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 10.25em;
-    height: 2.625em;
-    background-color: var(--mainbutton);
-    color: #fff;
-    border-radius: 6px;
-    
+.cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10.25em;
+  height: 2.625em;
+  background-color: var(--mainbutton);
+  color: #fff;
+  border-radius: 6px;
 }
 
 /* Heading Styling */
-h1, h2{
-    font-weight: var(--headingweight);
-    
+h1,
+h2 {
+  font-weight: var(--headingweight);
 }
 
-h1{
-    font-size: var(--mainheading);
-   display: flex;
-    justify-content: flex-start;
-    margin-bottom: 0.5em;
+h1 {
+  font-size: var(--mainheading);
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 0.5em;
 }
-h2{
-    font-size: var(--subheading);
-}
-
-h5, h6{
-    color: #9A9AA3;
-    font-weight: var(--fontlightweight);
+h2 {
+  font-size: var(--subheading);
 }
 
-.lead-text{
-    display: flex;
-    justify-content: flex-start;
+h5,
+h6 {
+  color: #9a9aa3;
+  font-weight: var(--fontlightweight);
 }
 
-
+.lead-text {
+  display: flex;
+  justify-content: flex-start;
+}
 
 /* Projects Page Category Filter Styling */
 
-
 .projects-content {
-    width: 80%;
-    margin: 0 auto;
+  width: 80%;
+  margin: 0 auto;
 }
 
 .filter-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
 }
-
 
 .all-category,
 .web-category,
-.experiments-category{
-border: 1px solid #29292F;
-border-radius: 6px;
-font: inherit;
-cursor: pointer;
-padding: 0.65em 1.1em;
-color: #F2F2F2;
-background: transparent;
-
+.experiments-category {
+  border: 1px solid #29292f;
+  border-radius: 6px;
+  font: inherit;
+  cursor: pointer;
+  padding: 0.65em 1.1em;
+  color: #f2f2f2;
+  background: transparent;
 }
 
+.projects-grid {
+  display: flex;
+  flex-direction: column;
 
-.projects-grid{
-display: flex;
-flex-direction: column;
-
-gap: clamp(3rem, 8vw, 6rem);
-margin: 3rem;
+  gap: clamp(3rem, 8vw, 6rem);
+  margin: 3rem;
 }
-.project-card{
-    display: flex;
-    align-items: center;
-        gap: clamp(1.5rem, 4vw, 4rem);
-
-
+.project-card {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
 }
 .filterable-project[hidden] {
-    display: none !important;
+  display: none !important;
 }
 
 .project-card:nth-child(even) {
-    flex-direction: row-reverse;
+  flex-direction: row-reverse;
 }
-.project-info{
-        flex: 1;
-    min-width: 0;
-
-}
-
-
-
-
-.project-thumbnail{
-    width: 580px;
-    height: 450px;
-    border-radius: 6px;
-    object-fit: cover;
-
+.project-info {
+  flex: 1;
+  min-width: 0;
 }
 
+.project-thumbnail {
+  width: 580px;
+  height: 450px;
+  border-radius: 6px;
+  object-fit: cover;
+}
 
 .project-category {
-    margin: 0 0 0.75rem;
-    color: var(--informationtext);
-    font-size: 0.9rem;
-    text-transform: uppercase;
+  margin: 0 0 0.75rem;
+  color: var(--informationtext);
+  font-size: 0.9rem;
+  text-transform: uppercase;
 }
 
 .view-project {
-    display: inline-block;
-    margin-top: 1rem;
-    color: var(--mainbutton);
-    text-decoration: none;
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--mainbutton);
+  text-decoration: none;
 }
-  .technology-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    list-style: none;
-    margin: 2.5rem 0 0;
-    padding: 0;
-  }
+.technology-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 2.5rem 0 0;
+  padding: 0;
+}
 
-  .technology-tag {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border: 1px solid #333;
-    border-radius: 90px;
-    padding: 0.4rem 0.75rem;
-    color: var(--informationtext);
-    font-size: 0.875rem;
-  }
+.technology-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #333;
+  border-radius: 90px;
+  padding: 0.4rem 0.75rem;
+  color: var(--informationtext);
+  font-size: 0.875rem;
+}
 
+.small-card-wrapper {
+  max-width: 350px;
+}
+.small-card-img {
+  height: 314px;
+}
 
-  .small-card-wrapper{
-    max-width: 350px;
-  }
-  .small-card-img{
-    height: 314px;
-  }
+.card-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  /* gap: 1rem; */
+}
 
-  .card-row{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-    /* gap: 1rem; */
+/* Filtered project layout */
+
+/* =================================
+   UNIFIED FILTERED PROJECT GRID
+================================= */
+
+.projects-grid.is-filtered {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 3rem 0;
+}
+
+/* Allow nested collections to share the grid */
+.projects-grid.is-filtered .featured-projects,
+.projects-grid.is-filtered .more-work,
+.projects-grid.is-filtered .card-row {
+  display: contents;
+}
+
+/* Hide More Work heading and description */
+.projects-grid.is-filtered .more-work-heading,
+.projects-grid.is-filtered .more-work-description {
+  display: none;
+}
+
+/* Standardise ALL project cards */
+.projects-grid.is-filtered .filterable-project {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+
+  padding: 1rem;
+  border: 1px solid var(--bordercolor);
+  border-radius: var(--borderradius);
+}
+
+/* Override alternating featured layout */
+.projects-grid.is-filtered .project-card:nth-child(even) {
+  flex-direction: column;
+}
+
+/* Standardise thumbnails */
+.projects-grid.is-filtered .project-thumbnail,
+.projects-grid.is-filtered .small-card-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--borderradius);
+}
+
+/* Remove featured project information sizing */
+.projects-grid.is-filtered .project-info {
+  flex: initial;
+  width: 100%;
+}
+
+/* Standardise project headings */
+.projects-grid.is-filtered .project-card h2,
+.projects-grid.is-filtered .small-card-wrapper h3 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+  margin: 0.5rem 0;
+}
+
+/* Standardise descriptions */
+.projects-grid.is-filtered .filterable-project > p,
+.projects-grid.is-filtered .project-info > p:not(.project-category) {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Technology tags */
+.projects-grid.is-filtered .technology-tags {
+  margin-top: 0.75rem;
+}
+
+/* Responsive layouts */
+@media (max-width: 992px) {
+  .projects-grid.is-filtered {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+
+@media (max-width: 576px) {
+  .projects-grid.is-filtered {
+    grid-template-columns: 1fr;
+  }
+}
+
 /*------------- Footer --------------------*/
 .site-footer {
   background-color: #333;

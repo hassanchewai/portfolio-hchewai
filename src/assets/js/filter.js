@@ -1,16 +1,24 @@
 let projectCards = [];
 
-export function init(initialCategory) {
-    projectCards = document.querySelectorAll(".filterable-project");
+const projectsGrid = document.querySelector("#projects-grid");
 
-    setCategory(initialCategory);
+export function init(initialCategory) {
+  projectCards = document.querySelectorAll(".filterable-project");
+
+  setCategory(initialCategory);
 }
 
 export function setCategory(category) {
-    projectCards.forEach((card) => {
-        const matchesCategory =
-            category === "*" || card.dataset.category === category;
+  const isFiltered = category !== "*";
 
-        card.hidden = !matchesCategory;
-    });
+  // Filter individual projects
+  projectCards.forEach((card) => {
+    const matchesCategory =
+      category === "*" || card.dataset.category === category;
+
+    card.hidden = !matchesCategory;
+  });
+
+  // Switch between featured and filtered layouts
+  projectsGrid.classList.toggle("is-filtered", isFiltered);
 }
