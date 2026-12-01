@@ -310,6 +310,56 @@ h6 {
   }
 }
 
+/* Project Article */
+
+.project-article {
+  width: 80%;
+  max-width: 1200px;
+  margin: 5rem auto;
+}
+
+.project-header {
+  margin-bottom: 3rem;
+}
+
+.project-header h1 {
+  margin: 0.5rem 0 1rem;
+}
+
+.project-header > p:last-child {
+  color: var(--informationtext);
+  line-height: 1.7;
+}
+
+.project-featured-image {
+  margin: 0 0 4rem;
+}
+
+.project-featured-image img {
+  display: block;
+  width: 100%;
+  max-height: 600px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--borderradius);
+}
+
+.project-content {
+  max-width: 850px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+.project-content h2 {
+  font-size: 2rem;
+  margin-top: 3rem;
+}
+
+.project-content p,
+.project-content li {
+  color: var(--informationtext);
+}
+
 /*------------- Footer --------------------*/
 .site-footer {
   background-color: #333;
