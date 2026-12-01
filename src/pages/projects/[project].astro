@@ -32,27 +32,18 @@ export function getStaticPaths() {
 const { project } = Astro.props;
 
 // Find the corresponding Markdown file
+// Find the corresponding Markdown file
 const markdownPath =
     `../../content/projects/${Astro.params.project}.md`;
 
 const markdown = projectContent[markdownPath];
 
-if (!markdown) {
-    throw new Error(
-        `Markdown content not found for project: ${Astro.params.project}`
-    );
-}
+// Markdown content is optional
+const Content = markdown?.Content;
 
-// Tell the editor this is an imported Astro Markdown module
-/** @type {any} */
-const markdownModule = markdown;
-
-// Extract Markdown content and frontmatter
-// @ts-ignore
-const Content = markdown.Content;
-
-// @ts-ignore
-const featuredImage = markdown.frontmatter.featuredImage;
+// Use the project's thumbnail if no featured image exists
+const featuredImage =
+    markdown?.frontmatter?.featuredImage ?? project.thumbnail;
 ---
 
 <html>
@@ -82,9 +73,13 @@ const featuredImage = markdown.frontmatter.featuredImage;
             </figure>
 
             <!-- Markdown Content -->
-            <article class="project-content">
-                <Content />
-            </article>
+          {
+    Content && (
+        <article class="project-content">
+            <Content />
+        </article>
+    )
+}
 
         </main>
 
