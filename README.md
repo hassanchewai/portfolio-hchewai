@@ -27,8 +27,8 @@ The collection will continue to expand as I develop additional skills and undert
 A selection of projects demonstrating my development experience:
 
 - **Client Website** – I use WordPress to develop a custom theme for my client who is a musician and needs to frequently update his page.
-
-WIP
+- **NextJS App** - I use Next JS to develop a CRUD web app to demonstrate ability to work with a provided API
+- ** Island Architecture Portfolio ** - I created a prototype of my research topic to demonstrate selective hydration and scalability while shipping little JavaScript 
 
 ## Technologies
 
