@@ -2,6 +2,8 @@
 featuredImage: "/images/luciano-wordpress.png"
 ---
 
+Built with [Tristan Hogan](https://web-development-front-end-foundatio.vercel.app/) and [Pearl yang](https://bihanny.com/)
+
 # Project Overview
 
 <!-- Introduce the project, its purpose and what you set out to achieve. -->
