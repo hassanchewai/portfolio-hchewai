@@ -2,7 +2,7 @@
 
 A personal portfolio showcasing my development projects, technical experiments and ongoing learning in web development.
 
-Live site: Still to be uploaded in the near future
+Live site: https://portfolio-hchewai.vercel.app/projects
 
 ## About
 
