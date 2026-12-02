@@ -1,31 +1,26 @@
-
 [
-    {
-        "slug": "luciano",
-        "title": "Client WordPress Theme",
-        "category": "web",
-        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eget mauris mauris. Praesent egestas id nisi non pretium. Mauris at.",
-        "thumbnail": "/images/placeholder.png",
-        "technologies": ["PHP", "WordPress"]
-    },
-      {
-        "slug": "nextapp",
-        "title": "Next JS App",
-        "category": "web",
-        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eget mauris mauris. Praesent egestas id nisi non pretium. Mauris at.",
-        "thumbnail": "/images/placeholder.png",
-        "technologies": ["NextJS", "CSS"]
-        
-    },
-      {
-        "slug": "portfolio",
-        "title": "Implementation of Island Architecture",
-        "category": "research",
-        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eget mauris mauris. Praesent egestas id nisi non pretium. Mauris at.",
-        "thumbnail": "/images/placeholder.png",
-        "technologies": ["JavaScript", "HTML", "CSS", "Astro"]
-    }
-   
-
-    
+  {
+    "slug": "luciano",
+    "title": "Client WordPress Theme",
+    "category": "web",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eget mauris mauris. Praesent egestas id nisi non pretium. Mauris at.",
+    "thumbnail": "/images/luciano-wordpress.png",
+    "technologies": ["PHP", "WordPress"]
+  },
+  {
+    "slug": "nextapp",
+    "title": "Next JS App",
+    "category": "web",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eget mauris mauris. Praesent egestas id nisi non pretium. Mauris at.",
+    "thumbnail": "/images/workboard.png",
+    "technologies": ["NextJS", "CSS"]
+  },
+  {
+    "slug": "portfolio",
+    "title": "Implementation of Island Architecture",
+    "category": "research",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eget mauris mauris. Praesent egestas id nisi non pretium. Mauris at.",
+    "thumbnail": "/images/island-portfolio.png",
+    "technologies": ["JavaScript", "HTML", "CSS", "Astro"]
+  }
 ]

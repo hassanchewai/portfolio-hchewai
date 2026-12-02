@@ -1,5 +1,5 @@
 ---
-featuredImage: "/images/placeholder.png"
+featuredImage: "/images/luciano-wordpress.png"
 ---
 
 ## Project Overview
