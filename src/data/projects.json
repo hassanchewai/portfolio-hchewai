@@ -3,7 +3,7 @@
     "slug": "luciano",
     "title": "Client WordPress Theme",
     "category": "web",
-    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eget mauris mauris. Praesent egestas id nisi non pretium. Mauris at.",
+    "description": "A client website developed for a professional musician, showcasing his musical work, services and professional portfolio through an engaging and accessible digital experience. The project involved developing a custom WordPress theme tailored to the client's needs and content.",
     "thumbnail": "/images/luciano-wordpress.png",
     "technologies": ["PHP", "WordPress"]
   },
@@ -11,7 +11,7 @@
     "slug": "nextapp",
     "title": "Next JS App",
     "category": "web",
-    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eget mauris mauris. Praesent egestas id nisi non pretium. Mauris at.",
+    "description": "A project management application developed with Next JS designed to help users organise projects, manage tasks, track milestones and monitor progress through an interactive dashboard. The application combines reusable components, dynamic routing, authentication and CRUD functionality to provide a centralised workspace for project management.",
     "thumbnail": "/images/workboard.png",
     "technologies": ["NextJS", "CSS"]
   },
@@ -19,7 +19,7 @@
     "slug": "portfolio",
     "title": "Implementation of Island Architecture",
     "category": "research",
-    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eget mauris mauris. Praesent egestas id nisi non pretium. Mauris at.",
+    "description": "A research-driven portfolio project exploring Island Architecture and selective hydration through Astro. Accompanied by a research paper, the project investigates how independently hydrated interactive components can improve website performance, reduce unnecessary JavaScript and create more lightweight web experiences. The portfolio serves as a practical demonstration of the concepts explored throughout the research.",
     "thumbnail": "/images/research-paper.png",
     "technologies": ["JavaScript", "HTML", "CSS", "Astro"]
   }

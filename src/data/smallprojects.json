@@ -3,7 +3,7 @@
     "slug": "ecommerce",
     "title": "Static E-commerce Rebuild in React",
     "category": "web",
-    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eget mauris mauris. Praesent egestas id nisi non pretium. Mauris at.",
+    "description": "A React-based rebuild of an ecommerce website, recreating its core shopping experience through reusable components and interactive functionality.",
     "thumbnail": "/images/react-ecommerce.png",
     "technologies": ["React", "CSS"]
   },
@@ -11,7 +11,7 @@
     "slug": "client-prototype",
     "title": "Client Bootstrap Prototype",
     "category": "web",
-    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eget mauris mauris. Praesent egestas id nisi non pretium. Mauris at.",
+    "description": "A responsive website prototype developed with Bootstrap, exploring layout design, reusable components and mobile-friendly user experiences for a client project.",
     "thumbnail": "/images/client-prototype.png",
     "technologies": ["Bootstrap", "CSS"]
   }
