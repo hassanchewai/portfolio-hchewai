@@ -96,13 +96,7 @@ import smallProjects from "../data/smallprojects.json";
                   <img
                     src={smallProject.thumbnail}
                     alt={smallProject.title}
-                    class:list={[
-                      "small-card-img",
-                      {
-                        "small-card-img--ecommerce":
-                          smallProject.slug === "ecommerce"
-                      }
-                    ]}
+                    class="small-card-img"
                   />
 
                   <h3>{smallProject.title}</h3>
