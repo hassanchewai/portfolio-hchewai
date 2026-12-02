@@ -2,36 +2,38 @@
 featuredImage: "/images/react-ecommerce.png"
 ---
 
-## Project Overview
+# Project Overview
 
-A custom WordPress theme developed for Luciano Mesiti,
-designed to showcase his music, services and professional work.
+Introduce the project, its purpose and what you set out to achieve.
 
-## The Challenge
+## The Problem
 
-The objective was to create a website that provided a
-centralised online presence while making it easier for
-visitors to explore his music and services.
-
-## Development
-
-The website was developed using WordPress, PHP, HTML,
-CSS and JavaScript.
-
-The project involved creating custom page templates,
-integrating dynamic content and implementing reusable
-components.
+Describe the problem or challenge that motivated the project.
 
 ## Technologies Used
 
-- WordPress
-- PHP
-- HTML
-- CSS
-- JavaScript
+- Technology 1 — Explain its purpose.
+- Technology 2 — Explain its purpose.
+- Technology 3 — Explain its purpose.
 
-## Outcome
+## Development Approach
 
-The completed website provides a structured platform
-for presenting Luciano's work and making his services
-accessible to visitors.
+Explain how you approached the project and the decisions you made during development.
+
+### Technical Decisions
+
+Discuss specific implementation choices and why you made them.
+
+### Challenges
+
+Describe any challenges you encountered and how you addressed them.
+
+## Results and Reflection
+
+Discuss the final outcome, what you achieved and what you learned.
+
+## Project Links
+
+[View Live Project](https://example.com)
+
+[View Source Code](https://github.com/example)
