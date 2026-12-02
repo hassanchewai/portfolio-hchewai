@@ -1,5 +1,5 @@
 ---
-# featuredImage: "/images/island-portfolio.png"
+featuredImage: "/images/research-paper.png"
 ---
 
 ## Project Overview

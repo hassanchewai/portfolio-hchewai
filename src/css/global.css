@@ -206,6 +206,11 @@ h6 {
   height: 314px;
 }
 
+.projects-grid:not(.is-filtered) .small-card-img--ecommerce {
+  width: 100%;
+  object-fit: cover;
+}
+
 .card-row {
   display: flex;
   flex-direction: row;

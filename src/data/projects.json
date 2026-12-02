@@ -20,7 +20,7 @@
     "title": "Implementation of Island Architecture",
     "category": "research",
     "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin eget mauris mauris. Praesent egestas id nisi non pretium. Mauris at.",
-    "thumbnail": "/images/island-portfolio.png",
+    "thumbnail": "/images/research-paper.png",
     "technologies": ["JavaScript", "HTML", "CSS", "Astro"]
   }
 ]
